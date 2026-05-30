@@ -1,0 +1,1698 @@
+<!-- TOWN PLANNING ONLY TEST/PREVIEW BUILD -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Emerald Digital Academy Town Planning CBT - TEST/PREVIEW</title>
+<style>
+:root{--emerald:#047857;--emerald-dark:#064e3b;--emerald-soft:#d1fae5;--gold:#f59e0b;--bg:#eefdf5;--card:rgba(255,255,255,.86);--text:#10251e;--muted:#587066;--danger:#dc2626;--blue:#2563eb;--grey:#e5e7eb;--shadow:0 20px 50px rgba(4,120,87,.18)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,#ecfdf5,#f8fafc 45%,#d1fae5);color:var(--text);min-height:100vh}.hero{background:linear-gradient(135deg,var(--emerald-dark),var(--emerald),#10b981);color:#fff;padding:26px 18px 34px;border-bottom-left-radius:34px;border-bottom-right-radius:34px;box-shadow:var(--shadow)}.hero-inner{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}h1{margin:0 0 7px;font-size:clamp(1.45rem,4vw,2.45rem);letter-spacing:-.03em}.subtitle{margin:0;font-size:.98rem;opacity:.95;line-height:1.6}.badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.33);padding:10px 14px;border-radius:999px;font-weight:700;backdrop-filter:blur(10px)}.container{max-width:1180px;margin:-22px auto 40px;padding:0 16px}.card{background:var(--card);border:1px solid rgba(255,255,255,.75);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(16px);padding:22px}.setup{max-width:790px;margin:0 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}label{font-size:.86rem;font-weight:800;color:var(--emerald-dark);display:block;margin-bottom:7px}input,select{width:100%;padding:14px 15px;border:1px solid #cbd5e1;border-radius:16px;background:#fff;font-size:1rem;outline:none}input:focus,select:focus{border-color:var(--emerald);box-shadow:0 0 0 4px rgba(16,185,129,.14)}.gl-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.gl-card{border:1.5px solid #cbd5e1;background:#fff;padding:16px;border-radius:20px;cursor:pointer;transition:.2s;min-height:112px}.gl-card:hover,.gl-card.active{border-color:var(--emerald);transform:translateY(-2px);box-shadow:0 14px 26px rgba(4,120,87,.14)}.gl-card strong{display:block;color:var(--emerald-dark);margin-bottom:7px}.gl-card span{font-size:.84rem;color:var(--muted);line-height:1.45}.btn{border:0;border-radius:16px;padding:13px 18px;font-weight:900;cursor:pointer;transition:.2s;font-size:.98rem}.btn-primary{background:linear-gradient(135deg,var(--emerald-dark),var(--emerald));color:#fff;box-shadow:0 14px 26px rgba(4,120,87,.22)}.btn-secondary{background:#fff;color:var(--emerald-dark);border:1px solid #cbd5e1}.btn-danger{background:var(--danger);color:#fff}.btn:disabled{opacity:.55;cursor:not-allowed}.exam-layout{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:18px;align-items:start}.topbar{position:sticky;top:0;z-index:20;margin-bottom:16px;display:flex;justify-content:space-between;gap:12px;align-items:center;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:22px;padding:13px 16px;box-shadow:0 10px 24px rgba(15,23,42,.08)}.timer{font-size:1.15rem;font-weight:950;color:var(--emerald-dark);padding:8px 12px;border-radius:14px;background:var(--emerald-soft)}.timer.danger{background:#fee2e2;color:var(--danger)}.meta{font-size:.88rem;color:var(--muted);font-weight:700}.question-card{min-height:430px}.q-label{color:var(--muted);font-size:.9rem;font-weight:800;margin-bottom:14px}.question-text{font-size:1.12rem;line-height:1.7;font-weight:800;margin-bottom:18px}.option{width:100%;text-align:left;margin:10px 0;padding:14px 14px;border-radius:18px;border:1.5px solid #d1d5db;background:#fff;cursor:pointer;font-size:1rem;line-height:1.5;display:flex;gap:10px;align-items:flex-start}.option:hover{border-color:var(--emerald)}.option.selected{border-color:var(--emerald);background:var(--emerald-soft);box-shadow:0 10px 22px rgba(4,120,87,.12)}.letter{font-weight:950;color:var(--emerald-dark);min-width:24px}.nav-row{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}.palette{position:sticky;top:90px}.palette h3{margin:0 0 10px;font-size:1rem;color:var(--emerald-dark)}.pal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pal-btn{border:0;border-radius:12px;height:38px;font-weight:950;cursor:pointer;color:#111827;background:var(--grey)}.pal-btn.current{background:var(--blue);color:#fff}.pal-btn.answered{background:var(--emerald);color:#fff}.pal-note{font-size:.78rem;color:var(--muted);line-height:1.5;margin-top:12px}.summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.summary-box{background:#fff;border-radius:18px;padding:16px;text-align:center;border:1px solid #e5e7eb}.summary-box strong{font-size:1.6rem;color:var(--emerald-dark)}.review-item{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:16px;margin:12px 0}.correct{color:var(--emerald);font-weight:900}.wrong{color:var(--danger);font-weight:900}.hidden{display:none!important}.modal-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.58);display:flex;align-items:center;justify-content:center;z-index:99;padding:16px}.modal{max-width:430px;width:100%;background:#fff;border-radius:26px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.22)}.modal h2{margin-top:0;color:var(--emerald-dark)}.notice{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:16px;padding:12px;margin:14px 0;font-weight:700}@media(max-width:820px){.grid,.gl-cards,.exam-layout,.summary-grid{grid-template-columns:1fr}.palette{position:static}.hero-inner{align-items:flex-start}.topbar{position:static;flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><div><h1>Emerald Digital Academy CBT Preview</h1><p class="subtitle">Town Planning Officers Cadre • Created by Jacinta Ewuzie • Powered by Emerald Digital Academy in partnership with Team Catalyst</p></div><div class="badge" id="versionBadge">TEST / PREVIEW VERSION</div></div></header>
+<main class="container">
+<section id="setupScreen" class="card setup"><h2>Candidate Access</h2><p class="meta">Select your grade level. The system will load only the 50 questions for your selected bank.</p><div class="notice" style="border-color:#fca5a5;background:#fff1f2;color:#991b1b"><strong>TEST / PREVIEW BUILD:</strong> This version is safe for testing and refresh checks. Test password: <strong>emerald</strong>.</div><div class="notice">Live session setting: 8:00 PM – 8:45 PM. Enter your full name, session password, and grade level to begin.</div><div class="grid"><div><label>Full Name</label><input id="candidateName" placeholder="Enter full name" /></div><div><label>Session Password</label><input id="sessionPassword" placeholder="Enter password" type="password" /></div></div><label style="margin-top:16px">Select Grade Level</label><div class="gl-cards" id="glCards"><div class="gl-card" data-gl="gl7_10"><strong>GL 7–10</strong><span>Operational development control, site inspection, approvals and field planning practice.</span></div><div class="gl-card" data-gl="gl12_14"><strong>GL 12–14</strong><span>Supervisory planning review, development control management and urban governance level.</span></div><div class="gl-card" data-gl="gl15_16"><strong>GL 15–16</strong><span>Strategic urban governance, Master Plan protection, infrastructure capacity and regional planning.</span></div></div><button class="btn btn-primary" id="startBtn">Start Test</button></section>
+<section id="examScreen" class="hidden"><div class="topbar"><div><div class="meta" id="candidateMeta"></div><div class="meta" id="progressMeta"></div></div><div class="timer" id="timer">25:00</div></div><div class="exam-layout"><div class="card question-card"><div class="q-label" id="qLabel"></div><div class="question-text" id="questionText"></div><div id="optionsBox"></div><div class="nav-row"><button class="btn btn-secondary" id="prevBtn">Previous</button><button class="btn btn-secondary" id="nextBtn">Next</button><button class="btn btn-danger" id="finishBtn">Finish Exam</button></div></div><aside class="card palette"><h3>Question Palette</h3><div class="pal-grid" id="paletteBox"></div><div class="pal-note">Grey = unanswered<br>Green = answered<br>Blue = current question</div></aside></div></section>
+<section id="reviewScreen" class="card hidden"><h2>Review Summary</h2><div class="summary-grid"><div class="summary-box"><strong id="scoreBox">0%</strong><div>Score</div></div><div class="summary-box"><strong id="correctBox">0</strong><div>Correct</div></div><div class="summary-box"><strong id="wrongBox">0</strong><div>Wrong</div></div><div class="summary-box"><strong id="unansweredBox">0</strong><div>Unanswered</div></div></div><div id="reviewList"></div></section>
+</main>
+<div id="modal" class="modal-backdrop hidden"><div class="modal"><h2>Submit Exam?</h2><p>Once submitted, answers cannot be changed in this session.</p><div class="nav-row"><button class="btn btn-secondary" id="cancelSubmit">Cancel</button><button class="btn btn-danger" id="confirmSubmit">Submit Now</button></div></div></div>
+<script>
+const questionBanks = {
+  "gl7_10": [
+    {
+      "question": "During a routine site inspection, a building under construction is found to have exceeded the approved setback. What is the most appropriate initial action?",
+      "options": [
+        "Recommend revocation of the land title",
+        "Prepare a demolition schedule immediately",
+        "Issue a contravention notice to the developer",
+        "Suspend all development approvals within the area"
+      ],
+      "answer": "C",
+      "explanation": "A contravention notice is the standard first enforcement step when a development deviates from approved plans."
+    },
+    {
+      "question": "A planning officer is assessing several development proposals within the Federal Capital Territory. Which consideration best reflects the purpose of the Abuja Master Plan?",
+      "options": [
+        "Allowing unrestricted development based on market demand",
+        "Promoting orderly and coordinated physical development",
+        "Concentrating all future growth within the city centre",
+        "Eliminating the need for development approvals"
+      ],
+      "answer": "B",
+      "explanation": "The Abuja Master Plan provides a framework for orderly, coordinated, and sustainable development within the FCT."
+    },
+    {
+      "question": "During the resolution of a boundary dispute between two adjacent plots, a Town Planning Officer needs access to verified cadastral records, parcel information, and digital land data. Which agency is the most appropriate source of such information?",
+      "options": [
+        "Abuja Metropolitan Management Council (AMMC)",
+        "Satellite Towns Development Department (STDD)",
+        "Abuja Geographic Information Systems (AGIS)",
+        "Development Control Department"
+      ],
+      "answer": "C",
+      "explanation": "AGIS maintains digital cadastral records, parcel information, and land administration data used for land management and planning decisions within the FCT."
+    },
+    {
+      "question": "A developer claims to possess approval documents during an inspection, but cannot produce them. What should the Town Planning Officer do first?",
+      "options": [
+        "Verify approval status through official records",
+        "Recommend immediate demolition",
+        "Arrest the site supervisor",
+        "Seal the entire neighbourhood"
+      ],
+      "answer": "A",
+      "explanation": "Official verification must precede further enforcement actions."
+    },
+    {
+      "question": "Under development control practice, a stop-work notice is issued primarily to:",
+      "options": [
+        "Facilitate plot allocation",
+        "Transfer ownership rights",
+        "Halt ongoing unauthorized development",
+        "Increase development charges"
+      ],
+      "answer": "C",
+      "explanation": "Stop-work notices are enforcement tools used to prevent continuation of unauthorized works."
+    },
+    {
+      "question": "A developer proposes a heavy-duty vehicle repair workshop directly beside a residential estate. Which planning principle is primarily used to prevent such incompatible land-use arrangements?",
+      "options": [
+        "Urban renewal",
+        "Infrastructure financing",
+        "Zoning",
+        "Plot amalgamation"
+      ],
+      "answer": "C",
+      "explanation": "Zoning regulates land uses within designated areas and helps prevent conflicts between incompatible developments such as industrial, commercial, and residential activities."
+    },
+    {
+      "question": "A proposed development is located within a designated floodplain. What should be the planning officer's primary concern?",
+      "options": [
+        "Building aesthetics",
+        "Environmental and public safety risks",
+        "Construction speed",
+        "Land registration fees"
+      ],
+      "answer": "B",
+      "explanation": "Floodplains present environmental hazards and risks to life and property."
+    },
+    {
+      "question": "The department primarily responsible for enforcing compliance with approved development plans in the FCT is:",
+      "options": [
+        "Development Control Department",
+        "Treasury Department",
+        "Federal Road Safety Corps",
+        "Public Complaints Commission"
+      ],
+      "answer": "A",
+      "explanation": "Development Control enforces planning regulations and approved development standards."
+    },
+    {
+      "question": "A planning team is assessing population growth, road networks, land-use patterns, and environmental constraints across several districts of the FCT. Which tool would provide the most effective support for analyzing and visualizing this information?",
+      "options": [
+        "Manual filing system",
+        "Geographic Information System (GIS)",
+        "Property valuation register",
+        "Development permit register"
+      ],
+      "answer": "B",
+      "explanation": "GIS enables planners to collect, analyze, visualize, and interpret spatial data, thereby supporting informed planning and decision-making."
+    },
+    {
+      "question": "A residential building is being converted into a commercial facility without approval. This situation is best described as:",
+      "options": [
+        "Urban renewal",
+        "Change of land use without authorization",
+        "Plot amalgamation",
+        "Density reduction"
+      ],
+      "answer": "B",
+      "explanation": "Conversion of an approved use to another use requires planning approval."
+    },
+    {
+      "question": "Population growth within Abuja continues to increase pressure on housing, transportation, and public services. Which planning strategy was adopted to help manage this pressure and promote balanced regional development?",
+      "options": [
+        "Restricting all development outside the city centre",
+        "Relocating all government institutions to rural areas",
+        "Developing satellite towns around the Federal Capital City",
+        "Limiting infrastructure provision within the FCT"
+      ],
+      "answer": "C",
+      "explanation": "Satellite towns were planned to accommodate population growth and reduce pressure on the Federal Capital City by promoting balanced development across the FCT."
+    },
+    {
+      "question": "A site inspection report should primarily contain:",
+      "options": [
+        "Political observations about the community",
+        "Personal opinions of the inspector",
+        "Unverified allegations from residents",
+        "Accurate findings, observations, and recommendations"
+      ],
+      "answer": "D",
+      "explanation": "Site inspection reports must be factual, objective, and professionally documented."
+    },
+    {
+      "question": "A landowner presents a document as evidence of legal rights over a plot within the FCT. Which document provides official evidence of a statutory right of occupancy?",
+      "options": [
+        "Building Completion Certificate",
+        "Site Analysis Report",
+        "Environmental Impact Assessment Report",
+        "Certificate of Occupancy"
+      ],
+      "answer": "D",
+      "explanation": "A Certificate of Occupancy serves as official evidence of a statutory right of occupancy over land."
+    },
+    {
+      "question": "While inspecting a site, you discover that approved drawings differ significantly from actual construction. What should be done first?",
+      "options": [
+        "Ignore the discrepancy pending project completion",
+        "Approve the variation verbally",
+        "Document the deviation and initiate enforcement procedures",
+        "Prepare a compliance certificate immediately"
+      ],
+      "answer": "C",
+      "explanation": "Deviations from approved plans must be documented and addressed through enforcement procedures."
+    },
+    {
+      "question": "A proposed housing development would require the removal of a designated green area that serves as a recreational and ecological buffer for the community. Which planning principle should primarily guide the review of this proposal?",
+      "options": [
+        "Revenue generation",
+        "Plot subdivision",
+        "Environmental sustainability",
+        "Procurement compliance"
+      ],
+      "answer": "C",
+      "explanation": "Environmental sustainability promotes the protection of green areas, ecological resources, and long-term environmental quality in urban development."
+    },
+    {
+      "question": "A major advantage of maintaining development standards within a residential district is that it:",
+      "options": [
+        "Prevents orderly growth of the area",
+        "Reduces the need for land registration",
+        "Preserves the character, safety, and functionality of the neighbourhood",
+        "Eliminates the need for planning approvals"
+      ],
+      "answer": "C",
+      "explanation": "Development standards help maintain environmental quality, safety, and orderly urban growth."
+    },
+    {
+      "question": "A rapidly growing settlement on the outskirts of Abuja is expanding into surrounding agricultural land without adequate infrastructure or planning controls. This situation is best described as:",
+      "options": [
+        "Urban renewal",
+        "Urban sprawl",
+        "Land consolidation",
+        "Density control"
+      ],
+      "answer": "B",
+      "explanation": "Urban sprawl refers to the uncontrolled outward expansion of urban development into surrounding areas, often without adequate planning or infrastructure."
+    },
+    {
+      "question": "A field officer observes construction activities on a plot whose approval status is uncertain. What is the most appropriate immediate action?",
+      "options": [
+        "Request evidence of approval and verify records",
+        "Order demolition of the structure",
+        "Recommend revocation of occupancy rights",
+        "Approve the development temporarily"
+      ],
+      "answer": "A",
+      "explanation": "Verification of approval status is required before any further enforcement action."
+    },
+    {
+      "question": "Which of the following is most likely to contribute to illegal developments within the FCT?",
+      "options": [
+        "Effective monitoring and enforcement",
+        "Strict adherence to approved layouts",
+        "Timely development approvals",
+        "Weak compliance with planning regulations"
+      ],
+      "answer": "D",
+      "explanation": "Poor compliance and weak enforcement often encourage illegal developments."
+    },
+    {
+      "question": "The relationship between land use planning and transportation planning is best described as:",
+      "options": [
+        "Independent and unrelated activities",
+        "Transportation planning determines ownership rights",
+        "Land use patterns influence travel demand and transport needs",
+        "Transportation planning replaces zoning regulations"
+      ],
+      "answer": "C",
+      "explanation": "Land use and transportation systems are interdependent and must be coordinated."
+    },
+    {
+      "question": "A district within the FCT is characterized by deteriorating infrastructure, poor drainage, abandoned buildings, and declining environmental quality. Which planning intervention is most appropriate for addressing these challenges?",
+      "options": [
+        "Urban renewal",
+        "Plot subdivision",
+        "Land titling",
+        "Density reduction"
+      ],
+      "answer": "A",
+      "explanation": "Urban renewal involves improving deteriorated urban areas through infrastructure upgrades, redevelopment, and environmental improvements."
+    },
+    {
+      "question": "During a site inspection, residents complain that a commercial facility is generating excessive traffic within a residential neighbourhood. The planning issue involved is primarily:",
+      "options": [
+        "Land use compatibility",
+        "Plot demarcation",
+        "Survey control",
+        "Land titling"
+      ],
+      "answer": "A",
+      "explanation": "Planning seeks to ensure compatible land uses within neighbourhoods."
+    },
+    {
+      "question": "Which of the following best explains the importance of setbacks in development control?",
+      "options": [
+        "They assist in revenue collection",
+        "They provide space for safety, ventilation, access, and aesthetics",
+        "They reduce the need for approvals",
+        "They determine land ownership"
+      ],
+      "answer": "B",
+      "explanation": "Setbacks improve environmental quality, accessibility, and safety."
+    },
+    {
+      "question": "A Town Planning Officer receives information that a developer has resumed work after a stop-work notice was served. What should follow?",
+      "options": [
+        "Withdraw all enforcement actions",
+        "Approve the development retroactively",
+        "Escalate enforcement and document non-compliance",
+        "Ignore the violation until project completion"
+      ],
+      "answer": "C",
+      "explanation": "Failure to comply with a stop-work notice requires stronger enforcement action."
+    },
+    {
+      "question": "One of the major functions of AGIS is to:",
+      "options": [
+        "Approve building designs",
+        "Conduct criminal investigations",
+        "Supervise road construction contracts",
+        "Maintain land information records and cadastral data"
+      ],
+      "answer": "D",
+      "explanation": "AGIS manages land information and digital cadastral records in the FCT."
+    },
+    {
+      "question": "Which road category primarily serves movement between major districts and activity centres?",
+      "options": [
+        "Access road",
+        "Collector road",
+        "Arterial road",
+        "Service lane"
+      ],
+      "answer": "C",
+      "explanation": "Arterial roads provide high-capacity movement across urban areas."
+    },
+    {
+      "question": "A planning officer discovers that a developer has encroached upon a designated green area. The most significant planning concern is:",
+      "options": [
+        "Violation of protected land-use provisions",
+        "Delay in utility billing",
+        "Reduction in survey documentation",
+        "Increase in approval processing time"
+      ],
+      "answer": "A",
+      "explanation": "Green areas are protected components of urban planning and environmental management."
+    },
+    {
+      "question": "Which of the following is most useful for monitoring changes in land use over large areas?",
+      "options": [
+        "Manual filing systems",
+        "Remote sensing imagery",
+        "Valuation reports",
+        "Occupancy certificates"
+      ],
+      "answer": "B",
+      "explanation": "Remote sensing provides current spatial information for land-use monitoring."
+    },
+    {
+      "question": "An application for development approval lacks critical technical drawings. The most appropriate action is to:",
+      "options": [
+        "Reject the application permanently",
+        "Approve the application conditionally",
+        "Forward it for construction monitoring",
+        "Request submission of the missing requirements"
+      ],
+      "answer": "D",
+      "explanation": "Applicants should be given an opportunity to provide missing documentation."
+    },
+    {
+      "question": "The concept of sustainable urban development seeks to balance:",
+      "options": [
+        "Environmental, social, and economic considerations",
+        "Surveying and engineering responsibilities only",
+        "Public and private land ownership only",
+        "Enforcement and prosecution activities"
+      ],
+      "answer": "A",
+      "explanation": "Sustainable development integrates environmental protection, social wellbeing, and economic growth."
+    },
+    {
+      "question": "A major road and drainage project has been approved for implementation within the Federal Capital Territory. Which institution is primarily responsible for executing such physical development and infrastructure projects?",
+      "options": [
+        "Abuja Geographic Information Systems (AGIS)",
+        "Federal Capital Development Authority (FCDA)",
+        "National Population Commission",
+        "Area Councils Service Secretariat"
+      ],
+      "answer": "B",
+      "explanation": "FCDA is responsible for planning, coordinating, and implementing physical development and infrastructure projects within the FCT."
+    },
+    {
+      "question": "A building approval application complies with zoning requirements but fails to meet minimum parking standards. The most appropriate decision is to:",
+      "options": [
+        "Approve the application because zoning requirements were satisfied",
+        "Recommend demolition after construction commences",
+        "Require compliance with parking standards before approval",
+        "Transfer the application to AGIS"
+      ],
+      "answer": "C",
+      "explanation": "All planning standards, including parking requirements, must be satisfied before approval."
+    },
+    {
+      "question": "A developer seeks a statutory right of occupancy over a parcel of land within the Federal Capital Territory. Which authority exercises the power to grant such rights under the Land Use Act in the FCT?",
+      "options": [
+        "Chairman of the Abuja Municipal Area Council",
+        "Director of Development Control",
+        "Minister of the Federal Capital Territory",
+        "Director of Urban and Regional Planning"
+      ],
+      "answer": "C",
+      "explanation": "In the FCT, the Minister exercises powers similar to those of a State Governor regarding the grant of statutory rights of occupancy."
+    },
+    {
+      "question": "A planning officer is reviewing a proposal for a high-rise residential development in an area with limited road capacity, drainage infrastructure, and public utilities. Which planning tool is most important in determining whether the proposed intensity of development is appropriate?",
+      "options": [
+        "Density control",
+        "Land registration",
+        "Plot valuation",
+        "Utility billing"
+      ],
+      "answer": "A",
+      "explanation": "Density control regulates the intensity of development to ensure that available infrastructure and services can adequately support the proposed land use."
+    },
+    {
+      "question": "A planning officer discovers that a developer has commenced construction after obtaining land allocation but before receiving building approval. The development is:",
+      "options": [
+        "Lawful because allocation has been granted",
+        "Acceptable if neighbours raise no objections",
+        "Automatically regularized by AGIS",
+        "Unauthorized because building approval is still required"
+      ],
+      "answer": "D",
+      "explanation": "Land allocation does not replace the requirement for development approval."
+    },
+    {
+      "question": "Which of the following best describes the role of the Satellite Towns Development Department (STDD)?",
+      "options": [
+        "Management of federal highways nationwide",
+        "Development and coordination of infrastructure within satellite towns",
+        "Issuance of Certificates of Occupancy",
+        "Regulation of financial institutions"
+      ],
+      "answer": "B",
+      "explanation": "STDD oversees infrastructure and development initiatives in satellite towns."
+    },
+    {
+      "question": "One important lesson from building collapse incidents is that:",
+      "options": [
+        "Planning standards may be ignored if construction is progressing well",
+        "Structural integrity should be verified throughout project implementation",
+        "Architectural drawings alone guarantee safety",
+        "Enforcement activities should cease after approval is granted"
+      ],
+      "answer": "B",
+      "explanation": "Continuous monitoring and compliance with approved standards are critical to building safety."
+    },
+    {
+      "question": "A development proposal is located within a designated utility corridor. What should be the planner's primary consideration?",
+      "options": [
+        "Protection of the reserved corridor and public infrastructure",
+        "Revenue generation potential",
+        "Future land resale value",
+        "Neighbourhood aesthetics only"
+      ],
+      "answer": "A",
+      "explanation": "Utility corridors are protected to ensure uninterrupted provision of essential services."
+    },
+    {
+      "question": "The National Building Code is intended primarily to:",
+      "options": [
+        "Standardize safe building practices and construction requirements",
+        "Allocate land to developers",
+        "Regulate vehicle licensing",
+        "Establish taxation procedures"
+      ],
+      "answer": "A",
+      "explanation": "The Code promotes safety, quality, and professionalism in building development."
+    },
+    {
+      "question": "Which action would most effectively reduce recurring flood risks in urban areas?",
+      "options": [
+        "Encouraging construction along natural drainage channels",
+        "Relaxing development standards within flood-prone locations",
+        "Enforcing development restrictions on floodplains",
+        "Reducing drainage maintenance activities"
+      ],
+      "answer": "C",
+      "explanation": "Restricting inappropriate development in flood-prone areas reduces flood vulnerability."
+    },
+    {
+      "question": "A Certificate of Occupancy primarily serves as:",
+      "options": [
+        "Approval for building construction",
+        "Evidence of legal land occupancy rights",
+        "A structural safety certificate",
+        "A development control permit"
+      ],
+      "answer": "B",
+      "explanation": "A C of O evidences a legally recognized right of occupancy."
+    },
+    {
+      "question": "A new district layout has been prepared showing proposed residential, commercial, recreational, and transportation facilities for future development. Which planning function is primarily responsible for preparing such long-term development proposals?",
+      "options": [
+        "Development Control",
+        "Development Planning",
+        "Site Enforcement",
+        "Contravention Management"
+      ],
+      "answer": "B",
+      "explanation": "Development Planning focuses on preparing policies, layouts, and proposals that guide future growth, while Development Control ensures compliance during implementation."
+    },
+    {
+      "question": "A field inspection reveals encroachment on a road setback reserved for future expansion. What is the strongest planning justification for enforcement action?",
+      "options": [
+        "The encroachment may obstruct future transportation improvements",
+        "The land value may increase excessively",
+        "The structure may become aesthetically outdated",
+        "The plot owner failed to notify neighbouring properties"
+      ],
+      "answer": "A",
+      "explanation": "Road setbacks preserve space for infrastructure expansion and public safety."
+    },
+    {
+      "question": "Which of the following factors most commonly contributes to the growth of informal settlements?",
+      "options": [
+        "Effective planning enforcement",
+        "Adequate housing supply",
+        "Accessible infrastructure provision",
+        "Rapid urbanization and housing shortages"
+      ],
+      "answer": "D",
+      "explanation": "Population growth combined with inadequate housing often leads to informal settlement formation."
+    },
+    {
+      "question": "A supervisor directs a Town Planning Officer to overlook an obvious planning violation because of external influence. The most professional response is to:",
+      "options": [
+        "Ignore the violation permanently",
+        "Remove all inspection records",
+        "Document findings and follow established procedures",
+        "Approve the development verbally"
+      ],
+      "answer": "C",
+      "explanation": "Professional integrity requires objective documentation and adherence to lawful procedures."
+    },
+    {
+      "question": "A development proposal seeks approval for a filling station adjacent to a primary school. The most important planning consideration is:",
+      "options": [
+        "Plot ownership history",
+        "Compatibility of adjoining land uses and public safety",
+        "Construction timeline submitted by the developer",
+        "Existing property tax records"
+      ],
+      "answer": "B",
+      "explanation": "Land-use compatibility and safety considerations are critical when potentially hazardous developments are proposed near sensitive uses."
+    },
+    {
+      "question": "Which of the following best describes the purpose of a site inspection report?",
+      "options": [
+        "To replace building approval documentation",
+        "To establish ownership of the property",
+        "To provide factual observations and professional recommendations",
+        "To authorize demolition directly"
+      ],
+      "answer": "C",
+      "explanation": "Site inspection reports document findings and provide recommendations for administrative action."
+    },
+    {
+      "question": "A developer submits an application for conversion of a residential property into a hotel. Before approval can be considered, the planning authority must primarily assess:",
+      "options": [
+        "Compatibility with approved land-use provisions",
+        "The developer's banking arrangements",
+        "The age of neighbouring buildings",
+        "Utility tariff schedules"
+      ],
+      "answer": "A",
+      "explanation": "Change of use applications must conform to planning and zoning requirements."
+    },
+    {
+      "question": "During a site inspection, a Town Planning Officer discovers that a developer has constructed a perimeter fence that extends beyond the approved plot boundary into a public right-of-way. What is the most appropriate planning concern?",
+      "options": [
+        "Encroachment on public land",
+        "Delay in land registration",
+        "Reduction in development density",
+        "Inadequate parking provision"
+      ],
+      "answer": "A",
+      "explanation": "Encroachment on public land or rights-of-way violates approved boundaries and may interfere with public infrastructure, access, and future development."
+    },
+    {
+      "question": "A planning officer discovers that approved drawings have been altered after approval without authorization. The most appropriate action is to:",
+      "options": [
+        "Accept the changes if construction quality appears satisfactory",
+        "Require formal review and approval of the alterations",
+        "Ignore the alterations pending project completion",
+        "Approve the changes verbally"
+      ],
+      "answer": "B",
+      "explanation": "Significant modifications require formal approval before implementation."
+    }
+  ],
+  "gl12_14": [
+    {
+      "question": "A District Planning Office receives multiple applications for high-density residential developments within an area originally designed for medium-density housing. As the supervising Town Planning Officer, what should be your MOST important initial consideration?",
+      "options": [
+        "Existing infrastructure carrying capacity",
+        "Architectural uniformity within the district",
+        "Projected commercial property values",
+        "Speed of processing development approvals"
+      ],
+      "answer": "A",
+      "explanation": "Infrastructure capacity assessment is critical when evaluating increased development intensity to avoid overloading roads, drainage, utilities, and social services."
+    },
+    {
+      "question": "A development approval committee identifies repeated conflicts between approved site plans and field implementation. Which management response is MOST effective?",
+      "options": [
+        "Increase approval processing speed",
+        "Transfer enforcement responsibilities entirely to consultants",
+        "Reduce technical review requirements",
+        "Strengthen construction-stage monitoring and compliance inspections"
+      ],
+      "answer": "D",
+      "explanation": "Continuous compliance monitoring during construction ensures adherence to approved planning conditions and minimizes deviations."
+    },
+    {
+      "question": "A proposed transportation corridor passes through an environmentally sensitive wetland district. What planning approach is MOST appropriate?",
+      "options": [
+        "Prioritize shortest alignment regardless of environmental impact",
+        "Eliminate drainage infrastructure from the corridor design",
+        "Conduct integrated environmental and transportation impact assessment",
+        "Restrict future public transport usage along the corridor"
+      ],
+      "answer": "C",
+      "explanation": "Integrated assessment balances transportation objectives with environmental protection requirements."
+    },
+    {
+      "question": "A GIS analysis indicates accelerated conversion of agricultural land into fragmented peri-urban development. Which planning challenge is MOST likely emerging?",
+      "options": [
+        "Controlled densification",
+        "Peripheral urban sprawl",
+        "Transit-oriented redevelopment",
+        "Institutional land consolidation"
+      ],
+      "answer": "B",
+      "explanation": "Fragmented conversion of peripheral land commonly indicates uncontrolled urban sprawl."
+    },
+    {
+      "question": "A supervising Town Planning Officer discovers that several developments received approval without adequate stormwater management provisions. What is the MOST strategic corrective measure?",
+      "options": [
+        "Introduce mandatory integrated drainage assessment during development review",
+        "Suspend all future developments indefinitely",
+        "Reduce infrastructure setback requirements",
+        "Permit drainage redesign after project completion only"
+      ],
+      "answer": "A",
+      "explanation": "Integrating drainage assessment into approval procedures proactively reduces flood and infrastructure risks."
+    },
+    {
+      "question": "A mixed-use urban redevelopment project proposes significant densification around a proposed transit hub. Which planning principle BEST supports the proposal?",
+      "options": [
+        "Peripheral exclusion zoning",
+        "Transit-oriented development",
+        "Leapfrog suburban expansion",
+        "Single-use corridor planning"
+      ],
+      "answer": "B",
+      "explanation": "Transit-oriented development promotes higher density around transportation infrastructure to improve accessibility and reduce vehicle dependence."
+    },
+    {
+      "question": "During review of a district development framework, a planning team identifies increasing incompatibility between industrial and residential uses. Which intervention is MOST appropriate?",
+      "options": [
+        "Introduce transitional buffer zones and revised zoning controls",
+        "Expand industrial activities into residential districts",
+        "Eliminate environmental performance standards",
+        "Increase residential densities within industrial corridors"
+      ],
+      "answer": "A",
+      "explanation": "Buffer zones and revised zoning improve compatibility and reduce land-use conflicts."
+    },
+    {
+      "question": "A large-scale housing proposal complies with density regulations but lacks adequate social infrastructure allocation. What planning concern is MOST relevant?",
+      "options": [
+        "Urban service imbalance",
+        "Architectural repetition",
+        "Reduced land market competition",
+        "Inconsistent cadastral referencing"
+      ],
+      "answer": "A",
+      "explanation": "Balanced urban development requires adequate schools, healthcare, recreation, and community facilities alongside housing."
+    },
+    {
+      "question": "Which planning strategy MOST effectively supports climate resilience in rapidly urbanizing districts?",
+      "options": [
+        "Expansion of impermeable paved surfaces",
+        "Elimination of open-space requirements",
+        "Integration of green infrastructure and flood-sensitive design",
+        "Concentration of development within drainage channels"
+      ],
+      "answer": "C",
+      "explanation": "Green infrastructure improves stormwater management, environmental quality, and climate adaptation capacity."
+    },
+    {
+      "question": "A district development review reveals repeated encroachment into utility right-of-way corridors. Which management response is MOST appropriate?",
+      "options": [
+        "Retrospective approval of all encroachments",
+        "Strengthened corridor protection and enforcement coordination",
+        "Reduction of utility corridor dimensions",
+        "Suspension of infrastructure expansion planning"
+      ],
+      "answer": "B",
+      "explanation": "Utility corridors require coordinated protection to preserve infrastructure safety and operational integrity."
+    },
+    {
+      "question": "A proposed district redevelopment scheme introduces higher residential density without drainage upgrade. What is the MOST critical technical concern?",
+      "options": [
+        "Reduced neighbourhood visual quality",
+        "Increased demand for commercial frontage",
+        "Lower plot subdivision efficiency",
+        "Flood risk and infrastructure overload"
+      ],
+      "answer": "D",
+      "explanation": "Higher density increases runoff and infrastructure demand; without drainage upgrade, flooding and system overload are likely."
+    },
+    {
+      "question": "A mixed-use proposal shows direct conflict between service delivery access and pedestrian routes. What is the BEST planning response?",
+      "options": [
+        "Separate pedestrian circulation from service access",
+        "Reduce the residential component only",
+        "Increase access points along the main road",
+        "Convert the development to single-use commercial"
+      ],
+      "answer": "A",
+      "explanation": "Separating pedestrian and service movement improves safety, circulation, and site functionality."
+    },
+    {
+      "question": "A GIS analysis reveals conversion of wetlands into residential layouts. What should be the major planning concern?",
+      "options": [
+        "Increased commercial visibility",
+        "Reduced need for open space",
+        "Ecological degradation and flood vulnerability",
+        "Improved residential land absorption"
+      ],
+      "answer": "C",
+      "explanation": "Wetland conversion reduces natural drainage capacity and increases flood and ecological risks."
+    },
+    {
+      "question": "A proposed institutional complex will generate peak-hour traffic beyond nearby junction capacity. What should be required before approval?",
+      "options": [
+        "More perimeter landscaping",
+        "Traffic impact assessment and mitigation plan",
+        "Reduction of plot boundary beacons",
+        "Revised building elevation drawings only"
+      ],
+      "answer": "B",
+      "explanation": "Traffic impact assessment determines whether road capacity, access, parking, and junction performance can support the proposal."
+    },
+    {
+      "question": "A district planning authority discovers that several approved developments have significantly exceeded projected water-demand assumptions used during infrastructure planning. What should be the MOST immediate supervisory concern?",
+      "options": [
+        "Utility service reliability and infrastructure stress",
+        "Reduced architectural consistency",
+        "Increased landscaping requirements",
+        "Lower property valuation performance"
+      ],
+      "answer": "A",
+      "explanation": "Development intensity beyond planning assumptions can overload utility systems and compromise service reliability."
+    },
+    {
+      "question": "A redevelopment proposal recommends adaptive reuse of old public buildings instead of total demolition. What planning objective is MOST supported?",
+      "options": [
+        "Preservation of urban character and sustainable redevelopment",
+        "Elimination of land-use controls",
+        "Expansion of peripheral growth",
+        "Reduction of mixed-use potential"
+      ],
+      "answer": "A",
+      "explanation": "Adaptive reuse preserves identity, reduces waste, and supports sustainable urban regeneration."
+    },
+    {
+      "question": "A satellite settlement layout lacks coordination between housing areas, employment nodes, and transport corridors. What is the main deficiency?",
+      "options": [
+        "Excessive recreational allocation",
+        "Reduced architectural uniformity",
+        "Poor land-use and transport integration",
+        "Overuse of building setbacks"
+      ],
+      "answer": "C",
+      "explanation": "Satellite settlements require coordinated housing, employment, transport, and infrastructure planning."
+    },
+    {
+      "question": "A commercial proposal introduces several direct access points onto an arterial road. What is the MOST serious planning implication?",
+      "options": [
+        "Improved frontage utilization",
+        "Reduced parking demand",
+        "Better pedestrian priority",
+        "Increased traffic conflict and reduced corridor efficiency"
+      ],
+      "answer": "D",
+      "explanation": "Multiple access points on arterial roads disrupt traffic flow and increase conflict points."
+    },
+    {
+      "question": "A high-density estate proposal provides inadequate schools, clinics, and recreational space. What principle has been neglected?",
+      "options": [
+        "Corridor preservation",
+        "Balanced neighbourhood planning",
+        "Road hierarchy classification",
+        "Cadastral verification"
+      ],
+      "answer": "B",
+      "explanation": "High-density housing must be supported by social infrastructure and community facilities."
+    },
+    {
+      "question": "A development exceeds approved plot coverage but remains within height limits. What is the key planning issue?",
+      "options": [
+        "Inadequate structural certification",
+        "Reduced skyline control",
+        "Excessive site coverage and reduced permeability",
+        "Improved land-use efficiency"
+      ],
+      "answer": "C",
+      "explanation": "Excessive plot coverage reduces open space, increases runoff, and weakens environmental performance."
+    },
+    {
+      "question": "A proposed district commercial centre is projected to attract substantial pedestrian activity, but the layout provides discontinuous walkways and unsafe road crossings. What is the MOST appropriate planning recommendation?",
+      "options": [
+        "Increase parking supply without altering pedestrian facilities",
+        "Introduce integrated pedestrian circulation and crossing infrastructure",
+        "Relocate all commercial activities to peripheral districts",
+        "Reduce landscaping allocation to widen carriageways"
+      ],
+      "answer": "B",
+      "explanation": "Integrated pedestrian systems improve safety, accessibility, and circulation efficiency within activity centres."
+    },
+    {
+      "question": "A Town Planning Officer reviewing a peri-urban expansion proposal identifies fragmented development separated by large undeveloped parcels. Which urban growth pattern is MOST evident?",
+      "options": [
+        "Compact urban infill",
+        "Corridor intensification",
+        "Leapfrog development",
+        "Transit-oriented clustering"
+      ],
+      "answer": "C",
+      "explanation": "Leapfrog development creates fragmented urban growth and inefficient infrastructure distribution."
+    },
+    {
+      "question": "A proposed housing estate allocates residential plots directly adjacent to a high-noise industrial corridor without transition measures. What planning intervention is MOST appropriate?",
+      "options": [
+        "Introduce compatible buffer and transition zoning",
+        "Increase residential plot density near the corridor",
+        "Eliminate landscape setbacks along the boundary",
+        "Permit mixed industrial-residential occupancy without restrictions"
+      ],
+      "answer": "A",
+      "explanation": "Buffers reduce environmental conflict and improve compatibility between industrial and residential land uses."
+    },
+    {
+      "question": "A redevelopment proposal within a mature urban district introduces extensive paving with minimal permeable surfaces. Which environmental impact is MOST likely?",
+      "options": [
+        "Reduced urban heat retention",
+        "Improved groundwater recharge",
+        "Increased stormwater runoff concentration",
+        "Enhanced ecological absorption capacity"
+      ],
+      "answer": "C",
+      "explanation": "Excessive impervious surfaces increase runoff and reduce infiltration capacity."
+    },
+    {
+      "question": "A planning authority identifies increasing obstruction of natural drainage channels by informal developments. What is the MOST immediate urban risk?",
+      "options": [
+        "Reduced transportation demand",
+        "Increased urban flooding vulnerability",
+        "Lower infrastructure maintenance costs",
+        "Improved environmental retention performance"
+      ],
+      "answer": "B",
+      "explanation": "Drainage obstruction disrupts stormwater flow and significantly increases flood exposure."
+    },
+    {
+      "question": "A district transportation study reveals excessive dependence on private vehicles despite high population density. Which planning strategy is MOST appropriate?",
+      "options": [
+        "Expansion of isolated low-density districts",
+        "Reduction of pedestrian connectivity systems",
+        "Integrated public transport and mixed-use development",
+        "Elimination of transit-oriented land allocation"
+      ],
+      "answer": "C",
+      "explanation": "Public transport integration and mixed-use planning reduce private vehicle dependence and improve mobility efficiency."
+    },
+    {
+      "question": "A planning authority notices that multiple districts are approving developments independently without reference to the approved regional development framework. What is the MOST likely long-term consequence?",
+      "options": [
+        "Improved metropolitan coordination",
+        "Fragmented urban growth and planning inconsistency",
+        "Reduced infrastructure investment requirements",
+        "Increased environmental resilience"
+      ],
+      "answer": "B",
+      "explanation": "Development decisions that ignore regional frameworks often result in fragmented growth patterns and inefficient infrastructure provision."
+    },
+    {
+      "question": "A proposed institutional district lacks coordinated integration between internal circulation roads and surrounding arterial corridors. What planning issue is MOST evident?",
+      "options": [
+        "Reduced architectural hierarchy",
+        "Inadequate recreational zoning distribution",
+        "Excessive open-space allocation",
+        "Deficient transportation connectivity planning"
+      ],
+      "answer": "D",
+      "explanation": "Efficient transportation integration requires coordinated internal and external circulation systems."
+    },
+    {
+      "question": "A GIS-based development analysis identifies rapid reduction of green infrastructure across expanding urban districts. Which long-term urban consequence is MOST likely?",
+      "options": [
+        "Reduced surface temperature concentration",
+        "Improved ecological resilience",
+        "Increased environmental stress and heat-island effects",
+        "Lower runoff generation during rainfall events"
+      ],
+      "answer": "C",
+      "explanation": "Loss of vegetation increases urban heat retention and weakens environmental resilience."
+    },
+    {
+      "question": "A mixed-use redevelopment proposal introduces residential units above intensive late-night entertainment facilities. Which planning concern should receive the HIGHEST priority?",
+      "options": [
+        "Architectural façade treatment consistency",
+        "Vertical transportation redundancy",
+        "Commercial signage integration",
+        "Land-use compatibility and environmental conflict mitigation"
+      ],
+      "answer": "D",
+      "explanation": "Mixed-use developments require careful management of noise, circulation, and environmental compatibility between uses."
+    },
+    {
+      "question": "A planning authority reviewing a proposed urban renewal scheme observes that the redevelopment design displaces existing pedestrian activity corridors without replacement alternatives. What is the MOST significant planning implication?",
+      "options": [
+        "Reduced urban accessibility and movement continuity",
+        "Increased commercial density efficiency",
+        "Improved traffic segregation performance",
+        "Enhanced district infrastructure redundancy"
+      ],
+      "answer": "A",
+      "explanation": "Pedestrian corridors are critical for accessibility, urban interaction, and movement continuity within redevelopment areas."
+    },
+    {
+      "question": "A Town Planning Officer evaluating a proposed housing estate identifies that the internal road system funnels all traffic into a single access point connected to a major arterial road. Which transportation concern is MOST relevant?",
+      "options": [
+        "Reduced pedestrian landscaping opportunity",
+        "Excessive traffic concentration and operational bottlenecks",
+        "Improved emergency response circulation",
+        "Increased environmental permeability"
+      ],
+      "answer": "B",
+      "explanation": "Overdependence on a single access point can create congestion, safety risks, and circulation inefficiencies."
+    },
+    {
+      "question": "A district commercial redevelopment proposal significantly reduces building setback distances to maximize leasable floor space. Which planning impact is MOST likely?",
+      "options": [
+        "Improved drainage infiltration capacity",
+        "Increased transportation integration",
+        "Reduced environmental quality and circulation efficiency",
+        "Enhanced utility maintenance accessibility"
+      ],
+      "answer": "C",
+      "explanation": "Reduced setbacks compromise ventilation, accessibility, circulation, and environmental performance."
+    },
+    {
+      "question": "A satellite town expansion proposal introduces extensive residential growth without corresponding employment-generating land uses. Which long-term planning problem is MOST likely?",
+      "options": [
+        "Reduced infrastructure demand concentration",
+        "Excessive dependence on external commuting patterns",
+        "Improved regional land-use balance",
+        "Lower transportation pressure during peak periods"
+      ],
+      "answer": "B",
+      "explanation": "Settlements lacking employment opportunities generate heavy commuting pressure and transportation imbalance."
+    },
+    {
+      "question": "A GIS assessment reveals progressive development encroachment into designated green-belt corridors surrounding a metropolitan district. What planning objective is MOST threatened?",
+      "options": [
+        "Containment of uncontrolled urban expansion",
+        "Intensification of central commercial activity",
+        "Reduction of mixed-use interaction",
+        "Expansion of utility distribution systems"
+      ],
+      "answer": "A",
+      "explanation": "Green belts are intended to contain urban sprawl and preserve environmental quality."
+    },
+    {
+      "question": "A planning authority reviewing a high-density mixed-use proposal identifies insufficient fire access routes between building clusters. Which planning concern is MOST critical?",
+      "options": [
+        "Reduced architectural consistency",
+        "Increased parking inefficiency",
+        "Deficient emergency access and safety compliance",
+        "Lower infrastructure utilization ratios"
+      ],
+      "answer": "C",
+      "explanation": "Emergency access is essential for fire response, evacuation, and operational safety."
+    },
+    {
+      "question": "A district planning office identifies increasing informal commercial activity obstructing designated pedestrian walkways within a transport interchange zone. What is the MOST immediate planning implication?",
+      "options": [
+        "Improved commercial interaction density",
+        "Reduced vehicular congestion exposure",
+        "Enhanced mixed-use integration",
+        "Compromised pedestrian safety and circulation"
+      ],
+      "answer": "D",
+      "explanation": "Obstructed pedestrian routes reduce accessibility and increase safety risks within high-movement corridors."
+    },
+    {
+      "question": "A proposed institutional campus introduces extensive surface parking areas while allocating minimal tree cover and green infrastructure. Which environmental effect is MOST likely?",
+      "options": [
+        "Reduced urban heat accumulation",
+        "Increased heat-island intensity and runoff generation",
+        "Improved ecological retention performance",
+        "Lower surface temperature concentration"
+      ],
+      "answer": "B",
+      "explanation": "Large impervious parking areas increase heat retention and stormwater runoff."
+    },
+    {
+      "question": "A planning review reveals that multiple proposed developments exceed approved population density assumptions used for existing utility infrastructure design. Which technical concern should receive the HIGHEST priority?",
+      "options": [
+        "Utility system overload and service reliability failure",
+        "Reduced architectural articulation consistency",
+        "Increased façade maintenance requirements",
+        "Lower transportation corridor utilization"
+      ],
+      "answer": "A",
+      "explanation": "Utility infrastructure designed for lower densities may fail under excessive development pressure."
+    },
+    {
+      "question": "A redevelopment proposal introduces high-rise buildings that obstruct previously established visual corridors toward a major civic landmark. Which urban design principle is MOST affected?",
+      "options": [
+        "Transportation hierarchy integration",
+        "Plot subdivision coordination",
+        "Preservation of urban visual identity",
+        "Utility corridor continuity"
+      ],
+      "answer": "C",
+      "explanation": "Visual corridors contribute to urban identity, orientation, and civic character preservation."
+    },
+    {
+      "question": "A district redevelopment proposal introduces intensive commercial activity without corresponding upgrade of public transport infrastructure. Which planning outcome is MOST likely?",
+      "options": [
+        "Increased traffic congestion and circulation pressure",
+        "Reduced demand for pedestrian infrastructure",
+        "Improved transportation efficiency across the district",
+        "Lower peak-hour vehicle generation"
+      ],
+      "answer": "A",
+      "explanation": "Commercial intensification without transportation upgrades increases traffic demand and operational pressure."
+    },
+    {
+      "question": "A planning authority identifies repeated conversion of approved residential plots into warehouse facilities within an urban neighborhood. Which planning principle is MOST directly compromised?",
+      "options": [
+        "Transit-oriented integration",
+        "Land-use compatibility and zoning compliance",
+        "Vertical circulation efficiency",
+        "Regional growth coordination"
+      ],
+      "answer": "B",
+      "explanation": "Warehousing activities may conflict with residential environments due to traffic, noise, and operational impacts."
+    },
+    {
+      "question": "A proposed housing development allocates buildings across steeply sloping terrain without adequate erosion-control measures. Which technical concern is MOST critical?",
+      "options": [
+        "Reduced architectural visibility",
+        "Lower utility accessibility",
+        "Geotechnical instability and environmental degradation",
+        "Excessive transportation permeability"
+      ],
+      "answer": "C",
+      "explanation": "Steep terrain requires erosion-control and slope-stability measures to prevent environmental and structural failure."
+    },
+    {
+      "question": "A Town Planning Officer reviewing a mixed-use corridor proposal observes inadequate separation between pedestrian pathways and high-speed vehicular lanes. What planning issue is MOST evident?",
+      "options": [
+        "Deficient circulation safety integration",
+        "Excessive density allocation",
+        "Reduced utility redundancy",
+        "Inadequate commercial frontage depth"
+      ],
+      "answer": "A",
+      "explanation": "Pedestrian and vehicular conflicts reduce safety and weaken circulation efficiency."
+    },
+    {
+      "question": "A GIS-based land-use assessment reveals increasing fragmentation of agricultural land at the metropolitan fringe. Which urban growth challenge is MOST likely emerging?",
+      "options": [
+        "Compact urban consolidation",
+        "Managed infrastructure concentration",
+        "Improved environmental retention performance",
+        "Peripheral urban sprawl and inefficient expansion"
+      ],
+      "answer": "D",
+      "explanation": "Fragmented peri-urban conversion commonly signals uncontrolled sprawl and inefficient infrastructure extension."
+    },
+    {
+      "question": "A proposed institutional district concentrates multiple large facilities within a single corridor without staggered traffic-distribution planning. Which transportation impact is MOST likely?",
+      "options": [
+        "Improved intersection performance",
+        "Peak-period congestion concentration",
+        "Reduced demand for public transport systems",
+        "Enhanced pedestrian mobility efficiency"
+      ],
+      "answer": "B",
+      "explanation": "Concentrated institutional traffic without distribution planning increases congestion during peak periods."
+    },
+    {
+      "question": "A redevelopment proposal within a mature urban district eliminates most existing vegetation to maximize development coverage. Which environmental planning objective is MOST affected?",
+      "options": [
+        "Transportation integration capacity",
+        "Utility distribution coordination",
+        "Urban ecological resilience and thermal regulation",
+        "Corridor-access hierarchy management"
+      ],
+      "answer": "C",
+      "explanation": "Vegetation contributes to stormwater management, cooling, and environmental quality."
+    },
+    {
+      "question": "A planning authority reviewing a district expansion proposal identifies that utility infrastructure extensions significantly exceed projected development absorption rates. What planning concern is MOST relevant?",
+      "options": [
+        "Premature infrastructure investment inefficiency",
+        "Reduced transportation accessibility",
+        "Inadequate emergency circulation",
+        "Excessive land-use intensification"
+      ],
+      "answer": "A",
+      "explanation": "Infrastructure should be phased in alignment with realistic development demand and growth projections."
+    },
+    {
+      "question": "A proposed commercial complex introduces loading bays directly adjacent to major pedestrian entrances. Which planning concern should receive the HIGHEST priority?",
+      "options": [
+        "Reduced façade continuity",
+        "Deficient service and pedestrian circulation separation",
+        "Inadequate signage hierarchy",
+        "Excessive open-space allocation"
+      ],
+      "answer": "B",
+      "explanation": "Service loading areas should be separated from pedestrian entrances to improve safety and circulation efficiency."
+    },
+    {
+      "question": "A metropolitan planning framework emphasizes concentrating future growth within already serviced urban districts rather than extending development into peripheral undeveloped areas. Which planning objective is MOST directly being pursued?",
+      "options": [
+        "Urban consolidation and infrastructure efficiency",
+        "Leapfrog development expansion",
+        "Ribbon development intensification",
+        "Peripheral land fragmentation"
+      ],
+      "answer": "A",
+      "explanation": "Urban consolidation promotes efficient use of existing infrastructure, reduces sprawl, and supports sustainable urban growth."
+    }
+  ],
+  "gl15_16": [
+    {
+      "question": "A major developer seeks approval for a high-density commercial complex within an area designated as green buffer in the Abuja Master Plan. As a senior Town Planning Officer, what should guide your recommendation MOST appropriately?",
+      "options": [
+        "Political importance of the investor",
+        "Existing traffic volume in the district",
+        "Compliance with the approved land use provisions",
+        "Potential internally generated revenue"
+      ],
+      "answer": "C",
+      "explanation": "The Abuja Master Plan remains the primary framework guiding land use decisions. Approval recommendations must align with approved land use provisions to preserve orderly urban development."
+    },
+    {
+      "question": "A subordinate officer approved a development application without conducting the required site inspection. As a supervising officer, your BEST immediate administrative response is to:",
+      "options": [
+        "Ignore the issue because approval has already been granted",
+        "Initiate a review of the approval process and document the breach",
+        "Transfer the officer to another district office",
+        "Recommend immediate dismissal without investigation"
+      ],
+      "answer": "B",
+      "explanation": "Administrative accountability requires investigation, documentation, and procedural review before disciplinary measures are determined."
+    },
+    {
+      "question": "A major infrastructure project is delayed because multiple government records show conflicting land ownership information for the proposed corridor. As a Director-level Town Planning Officer, which institutional capability is MOST critical to resolving the dispute objectively?",
+      "options": [
+        "Political mediation between affected communities",
+        "Digital land information and cadastral verification systems",
+        "Temporary suspension of all land administration functions",
+        "Expansion of district planning boundaries"
+      ],
+      "answer": "B",
+      "explanation": "Reliable digital cadastral and land information systems provide the objective evidence required for resolving complex land administration disputes."
+    },
+    {
+      "question": "A developer continues construction after receiving a stop-work order. What should be the MOST appropriate next enforcement action?",
+      "options": [
+        "Recommend enforcement escalation in line with development control procedures",
+        "Approve the development retrospectively",
+        "Suspend all activities within the district indefinitely",
+        "Refer the matter directly to procurement officers"
+      ],
+      "answer": "A",
+      "explanation": "Persistent non-compliance after a stop-work order justifies escalation through established enforcement mechanisms."
+    },
+    {
+      "question": "Despite decades of investment in satellite towns, population pressure within the Federal Capital City continues to increase. Which strategic concern should receive the HIGHEST policy attention?",
+      "options": [
+        "Whether satellite towns should be abolished",
+        "Alignment between housing, employment opportunities, and transportation systems",
+        "Reduction of all future infrastructure investment",
+        "Elimination of regional development planning"
+      ],
+      "answer": "B",
+      "explanation": "Satellite towns achieve their objectives only when supported by coordinated housing, employment, and transportation systems."
+    },
+    {
+      "question": "A senior officer discovers that political pressure is being exerted to regularize an illegal structure built on a designated road corridor. What is the MOST professional response?",
+      "options": [
+        "Approve the structure to avoid conflict",
+        "Delay action indefinitely",
+        "Apply planning regulations objectively and document all directives",
+        "Transfer responsibility verbally to junior staff"
+      ],
+      "answer": "C",
+      "explanation": "Senior public officers are expected to uphold professional ethics, transparency, and lawful procedures despite external pressure."
+    },
+    {
+      "question": "Which factor is MOST responsible for the increasing emergence of informal settlements around Abuja?",
+      "options": [
+        "Excessive industrial zoning",
+        "Declining agricultural production nationwide",
+        "Rapid urbanization and inadequate affordable housing",
+        "Expansion of railway terminals only"
+      ],
+      "answer": "C",
+      "explanation": "Rapid population growth combined with housing shortages contributes significantly to informal settlement expansion."
+    },
+    {
+      "question": "A high-profile enforcement case reaches court, and the department must justify its actions. Which characteristic of the original site inspection report becomes MOST important?",
+      "options": [
+        "Length of the report",
+        "Number of officers involved",
+        "Evidence-based findings supported by verifiable documentation",
+        "Speed of report submission"
+      ],
+      "answer": "C",
+      "explanation": "Enforcement actions are strongest when supported by objective findings, documentary evidence, and professional observations."
+    },
+    {
+      "question": "Persistent service delivery failures within the Abuja Metropolitan Area have resulted in overlapping responsibilities among multiple agencies. Which governance principle is MOST important for improving performance?",
+      "options": [
+        "Institutional isolation",
+        "Inter-agency coordination and accountability",
+        "Independent infrastructure development",
+        "Restriction of stakeholder engagement"
+      ],
+      "answer": "B",
+      "explanation": "Complex metropolitan systems require strong coordination, accountability, and clearly defined institutional responsibilities."
+    },
+    {
+      "question": "A proposal for redevelopment within an established district would MOST likely require which consideration first?",
+      "options": [
+        "Personal preference of residents only",
+        "Compatibility with existing planning standards and infrastructure capacity",
+        "Availability of imported construction materials",
+        "Political party approval"
+      ],
+      "answer": "B",
+      "explanation": "Urban redevelopment must align with planning standards, infrastructure capability, and sustainable land use principles."
+    },
+    {
+      "question": "Which of the following is the MOST effective long-term strategy for reducing building collapse incidents in the FCT?",
+      "options": [
+        "Increasing property taxation",
+        "Reducing professional supervision requirements",
+        "Limiting all high-rise developments",
+        "Enforcing compliance with approved building standards and inspections"
+      ],
+      "answer": "D",
+      "explanation": "Consistent enforcement of building regulations and professional inspections is critical to structural safety."
+    },
+    {
+      "question": "A strategic public project requires acquisition of land currently under competing claims by several interests. Which authority ultimately exercises statutory land administration powers within the FCT?",
+      "options": [
+        "Area Council Chairmen",
+        "Traditional Institutions",
+        "The FCT Minister acting on behalf of the Federal Government",
+        "District Planning Committees"
+      ],
+      "answer": "C",
+      "explanation": "The FCT Minister exercises statutory land administration powers on behalf of the Federal Government within the Territory."
+    },
+    {
+      "question": "A department consistently experiences delays in processing development applications. Which management approach would BEST improve operational efficiency?",
+      "options": [
+        "Eliminate all documentation procedures",
+        "Introduce workflow monitoring and interdepartmental coordination mechanisms",
+        "Suspend public complaints entirely",
+        "Centralize all field inspections under one officer"
+      ],
+      "answer": "B",
+      "explanation": "Workflow monitoring and coordination improve accountability, transparency, and service delivery efficiency."
+    },
+    {
+      "question": "Which transportation planning measure is MOST effective in reducing traffic congestion in rapidly growing urban districts?",
+      "options": [
+        "Expansion of mass transit systems integrated with land use planning",
+        "Elimination of pedestrian pathways",
+        "Restriction of drainage infrastructure projects",
+        "Reduction of road signage"
+      ],
+      "answer": "A",
+      "explanation": "Integrated transportation and land use planning supports efficient mobility and sustainable urban growth."
+    },
+    {
+      "question": "A senior planning officer receives conflicting directives concerning enforcement against an illegal development. According to public service ethics, the officer should FIRST:",
+      "options": [
+        "Act solely on verbal instructions",
+        "Seek clarification through proper official channels and maintain documentation",
+        "Ignore all directives temporarily",
+        "Delegate responsibility completely to external consultants"
+      ],
+      "answer": "B",
+      "explanation": "Public service accountability requires proper documentation, procedural compliance, and reliance on official communication channels."
+    },
+    {
+      "question": "A developer applies to convert a residential plot along a district collector road into a high-intensity commercial plaza. Which consideration should carry the GREATEST weight in evaluating the application?",
+      "options": [
+        "Compatibility with the district land use plan and infrastructure capacity",
+        "The projected rental income from the proposed development",
+        "The developer’s previous relationship with the department",
+        "Demand for additional office accommodation in nearby districts"
+      ],
+      "answer": "A",
+      "explanation": "Change-of-use applications must primarily be assessed against approved land use provisions, traffic implications, and infrastructure carrying capacity."
+    },
+    {
+      "question": "During an enforcement exercise, community leaders resist demolition of structures erected under high-voltage transmission lines. What should be the MOST strategic response by the supervising officer?",
+      "options": [
+        "Suspend all future enforcement operations in the district",
+        "Proceed with enforcement while strengthening stakeholder communication and safety justification",
+        "Permit temporary occupation pending political consultation",
+        "Transfer enforcement responsibility entirely to utility agencies"
+      ],
+      "answer": "B",
+      "explanation": "Public safety violations require enforcement, but strategic engagement with stakeholders helps reduce resistance and improve compliance."
+    },
+    {
+      "question": "Which situation BEST demonstrates a deviation from the Abuja Master Plan?",
+      "options": [
+        "Rehabilitation of aging drainage infrastructure",
+        "Construction of pedestrian facilities within residential districts",
+        "Encroachment of commercial activities into designated green areas",
+        "Introduction of bus rapid transit corridors"
+      ],
+      "answer": "C",
+      "explanation": "Green areas are protected land uses under the Master Plan and should not be converted to incompatible commercial activities."
+    },
+    {
+      "question": "A senior Town Planning Officer discovers discrepancies between AGIS land records and physical site conditions. What should be the MOST appropriate professional action?",
+      "options": [
+        "Approve development using only the physical survey submitted by the developer",
+        "Recommend suspension of all AGIS operations within the district",
+        "Ignore the discrepancy pending future district review",
+        "Initiate verification involving cadastral records, field inspection, and interdepartmental coordination"
+      ],
+      "answer": "D",
+      "explanation": "Verification of conflicting land information requires coordinated technical review before planning decisions are made."
+    },
+    {
+      "question": "In urban transportation planning, which strategy MOST effectively reduces dependence on private vehicles?",
+      "options": [
+        "Expansion of gated residential estates only",
+        "Integration of mass transit systems with mixed land use development",
+        "Restriction of commercial development within city centers",
+        "Conversion of pedestrian walkways into parking areas"
+      ],
+      "answer": "B",
+      "explanation": "Integrated transit and land use planning improves accessibility and reduces traffic congestion and vehicle dependency."
+    },
+    {
+      "question": "A contractor handling a public project offers unofficial incentives to accelerate planning approvals. Under public service ethics, the officer should:",
+      "options": [
+        "Decline the offer and formally document the interaction through official channels",
+        "Accept the incentive if project delivery timelines are critical",
+        "Delay the file indefinitely without explanation",
+        "Transfer the application to another officer without documentation"
+      ],
+      "answer": "A",
+      "explanation": "Public officers must uphold transparency, integrity, and accountability in all official transactions."
+    },
+    {
+      "question": "Which planning approach BEST supports climate resilience in rapidly urbanizing districts of the FCT?",
+      "options": [
+        "Reduction of drainage setbacks to maximize plot utilization",
+        "Expansion of impermeable paved surfaces in flood-prone areas",
+        "Preservation of natural drainage corridors and urban green infrastructure",
+        "Concentration of all developments along seasonal waterways"
+      ],
+      "answer": "C",
+      "explanation": "Green infrastructure and protection of natural drainage systems improve urban resilience against flooding and climate-related risks."
+    },
+    {
+      "question": "A field report indicates repeated approval violations by a major estate developer. As a departmental head, what is the MOST appropriate next step?",
+      "options": [
+        "Recommend enforcement measures supported by documented evidence and legal procedures",
+        "Suspend all planning approvals citywide pending policy review",
+        "Approve revised drawings retroactively without further assessment",
+        "Delegate the matter entirely to private consultants"
+      ],
+      "answer": "A",
+      "explanation": "Repeated contraventions require evidence-based enforcement consistent with due process and planning regulations."
+    },
+    {
+      "question": "A metropolitan review reveals that several districts are implementing projects that technically comply with development control requirements but collectively undermine long-term regional planning objectives. What governance lesson is MOST evident?",
+      "options": [
+        "Development control is sufficient without strategic planning",
+        "Strategic planning and development control must operate as complementary functions",
+        "Development planning should be abandoned once implementation begins",
+        "Districts should operate independently of regional frameworks"
+      ],
+      "answer": "B",
+      "explanation": "Strategic planning establishes long-term development objectives, while development control ensures that implementation aligns with those objectives."
+    },
+    {
+      "question": "A proposal for redevelopment within a high-density district is likely to require the CLOSEST scrutiny of:",
+      "options": [
+        "Landscaping preferences of adjacent residents",
+        "Political sponsorship arrangements",
+        "Infrastructure impact, traffic generation, and environmental compliance",
+        "Importation schedules for construction materials"
+      ],
+      "answer": "C",
+      "explanation": "Redevelopment in high-density districts significantly affects infrastructure systems and environmental conditions."
+    },
+    {
+      "question": "A review of urban growth patterns shows increasing deviations from approved layouts despite an active development control department. What should concern senior management MOST?",
+      "options": [
+        "Development control activities may be focusing on procedures rather than outcomes",
+        "Approved layouts should be revised annually",
+        "Site inspections should be discontinued",
+        "Development standards should be relaxed"
+      ],
+      "answer": "A",
+      "explanation": "Effective development control is measured not only by activity levels but by its ability to achieve compliance and orderly development outcomes."
+    },
+    {
+      "question": "A senior officer notices that enforcement teams are selectively targeting minor infractions while ignoring major contraventions by influential developers. What leadership action is MOST appropriate?",
+      "options": [
+        "Maintain existing operations to avoid institutional conflict",
+        "Limit enforcement only to newly developing districts",
+        "Suspend all district inspections temporarily",
+        "Reassign enforcement priorities based on objective regulatory standards and documented violations"
+      ],
+      "answer": "D",
+      "explanation": "Enforcement credibility depends on fairness, consistency, and objective application of regulations."
+    },
+    {
+      "question": "Which factor MOST contributes to delays in processing building plan approvals within large urban administrations?",
+      "options": [
+        "Presence of planning standards and technical guidelines",
+        "Multi-stage review processes without effective coordination mechanisms",
+        "Availability of GIS-based land information systems",
+        "Standardized application documentation requirements"
+      ],
+      "answer": "B",
+      "explanation": "Weak coordination across review stages commonly creates administrative bottlenecks and approval delays."
+    },
+    {
+      "question": "A planning officer is preparing recommendations concerning settlements developing along major drainage channels. Which recommendation is MOST professionally appropriate?",
+      "options": [
+        "Encourage permanent regularization regardless of flood risk",
+        "Convert all drainage corridors into commercial layouts",
+        "Permit expansion after payment of penalty fees only",
+        "Restrict further development while implementing environmental mitigation and relocation measures where necessary"
+      ],
+      "answer": "D",
+      "explanation": "Floodplain settlements present environmental and safety risks requiring controlled planning interventions."
+    },
+    {
+      "question": "Several satellite towns continue to function primarily as dormitory settlements, with most residents commuting daily into the city centre. Which strategic planning weakness is MOST likely responsible?",
+      "options": [
+        "Excessive environmental regulation",
+        "Weak integration of employment opportunities with settlement planning",
+        "Overprovision of social infrastructure",
+        "Excessive recreational land allocation"
+      ],
+      "answer": "B",
+      "explanation": "Balanced regional development requires integrating housing, employment, and transportation systems rather than creating commuter-dependent settlements."
+    },
+    {
+      "question": "A proposal for a high-rise mixed-use development is submitted within a district already experiencing severe traffic congestion and overstretched utilities. What should be the MOST critical basis for recommendation?",
+      "options": [
+        "Comprehensive assessment of infrastructure capacity and planning compliance",
+        "Anticipated increase in property tax revenue",
+        "The developer’s record of previous investments in Abuja",
+        "Availability of adjacent undeveloped plots for future expansion"
+      ],
+      "answer": "A",
+      "explanation": "Major developments must be evaluated against infrastructure carrying capacity, planning standards, and sustainability considerations."
+    },
+    {
+      "question": "An enforcement team discovers that approved building setbacks have been deliberately altered during construction. What should be the MOST appropriate immediate action?",
+      "options": [
+        "Suspend enforcement pending district-wide review",
+        "Issue appropriate contravention measures and require compliance verification",
+        "Permit completion before imposing penalties",
+        "Recommend automatic revocation of the land title immediately"
+      ],
+      "answer": "B",
+      "explanation": "Setback violations require immediate regulatory intervention through established enforcement procedures."
+    },
+    {
+      "question": "Which situation BEST reflects effective inter-agency coordination in development management within the FCT?",
+      "options": [
+        "Independent approval decisions without technical consultation",
+        "Delegating all planning matters solely to consultants",
+        "Collaborative review involving planning, engineering, environmental, and AGIS units",
+        "Restricting technical reviews to field officers only"
+      ],
+      "answer": "C",
+      "explanation": "Complex urban development issues require coordinated technical input from relevant agencies and departments."
+    },
+    {
+      "question": "A senior officer receives instructions to approve a development that conflicts with approved zoning regulations. Which response BEST aligns with public service accountability?",
+      "options": [
+        "Approve the application to maintain administrative harmony",
+        "Delay the application indefinitely without explanation",
+        "Transfer responsibility verbally to subordinate staff",
+        "Advise formally on the planning implications and maintain compliance with regulations"
+      ],
+      "answer": "D",
+      "explanation": "Professional accountability requires objective advice and adherence to lawful planning standards."
+    },
+    {
+      "question": "Which planning measure MOST effectively addresses urban sprawl within rapidly growing satellite settlements?",
+      "options": [
+        "Expansion of unregulated peripheral layouts",
+        "Controlled land use planning supported by infrastructure provision",
+        "Elimination of district development standards",
+        "Concentration of all commercial activities within rural corridors"
+      ],
+      "answer": "B",
+      "explanation": "Planned growth supported by infrastructure helps manage urban expansion sustainably."
+    },
+    {
+      "question": "A field inspection reveals construction on a designated floodplain despite prior enforcement notices. What should be the MOST strategic departmental response?",
+      "options": [
+        "Regularize the development after payment of penalties",
+        "Suspend all future floodplain inspections",
+        "Escalate enforcement actions in line with environmental and planning regulations",
+        "Approve temporary occupation until the rainy season begins"
+      ],
+      "answer": "C",
+      "explanation": "Persistent violations in environmentally sensitive areas require firm enforcement consistent with safety regulations."
+    },
+    {
+      "question": "Which factor MOST directly contributes to ineffective development control operations?",
+      "options": [
+        "Use of digital cadastral systems",
+        "Consistent interdepartmental communication",
+        "Weak monitoring and selective enforcement practices",
+        "Availability of approved district plans"
+      ],
+      "answer": "C",
+      "explanation": "Selective enforcement and poor monitoring undermine regulatory credibility and compliance."
+    },
+    {
+      "question": "A planning department is reviewing strategies to improve public confidence in approval processes. Which initiative would be MOST effective?",
+      "options": [
+        "Limiting access to planning information",
+        "Increasing undocumented discretionary approvals",
+        "Centralizing all complaints under external consultants",
+        "Strengthening transparency, timelines, and procedural accountability"
+      ],
+      "answer": "D",
+      "explanation": "Transparent procedures and accountability mechanisms improve institutional trust and efficiency."
+    },
+    {
+      "question": "Which of the following BEST demonstrates the practical application of GIS in development control?",
+      "options": [
+        "Monitoring spatial compliance and identifying unauthorized developments",
+        "Preparing annual payroll schedules for planning staff",
+        "Conducting legislative oversight hearings",
+        "Supervising procurement audits for non-technical departments"
+      ],
+      "answer": "A",
+      "explanation": "GIS supports spatial monitoring, mapping, and enforcement of planning compliance."
+    },
+    {
+      "question": "A developer challenges an enforcement notice by claiming verbal approval from a former official. What should guide the department’s response?",
+      "options": [
+        "Consideration of undocumented verbal assurances as binding approvals",
+        "Verification against officially approved records and statutory procedures",
+        "Automatic cancellation of the enforcement notice",
+        "Temporary suspension of all enforcement activities within the district"
+      ],
+      "answer": "B",
+      "explanation": "Planning decisions must rely on documented approvals and lawful procedures, not informal assurances."
+    },
+    {
+      "question": "Which transportation policy is MOST consistent with sustainable urban mobility principles?",
+      "options": [
+        "Expansion of parking facilities at the expense of pedestrian infrastructure",
+        "Restriction of mixed-use development near transit corridors",
+        "Integration of pedestrian networks with public transport systems",
+        "Elimination of non-motorized transport considerations from district planning"
+      ],
+      "answer": "C",
+      "explanation": "Integrated mobility systems improve accessibility and reduce transportation inefficiencies."
+    },
+    {
+      "question": "A senior Town Planning Officer identifies repeated delays in technical file movement between departments. What management intervention is MOST appropriate?",
+      "options": [
+        "Introduction of workflow tracking and performance monitoring systems",
+        "Elimination of interdepartmental reviews entirely",
+        "Reduction of technical documentation requirements for major developments",
+        "Restriction of field inspections to quarterly schedules only"
+      ],
+      "answer": "A",
+      "explanation": "Workflow monitoring improves efficiency, accountability, and turnaround time in administrative processes."
+    },
+    {
+      "question": "Which consideration is MOST important when evaluating redevelopment proposals within mature urban districts?",
+      "options": [
+        "Availability of ceremonial spaces for project commissioning",
+        "Compatibility with infrastructure capacity and urban design standards",
+        "Political sponsorship of the redevelopment initiative",
+        "Short-term revenue generation alone"
+      ],
+      "answer": "B",
+      "explanation": "Urban redevelopment must align with infrastructure capability and approved planning standards."
+    },
+    {
+      "question": "An internal audit reveals that some planning approvals were processed without complete documentation. As departmental leadership, what should be prioritized FIRST?",
+      "options": [
+        "Immediate closure of all pending applications indefinitely",
+        "Public announcement of disciplinary measures before investigation",
+        "Comprehensive compliance review and strengthening of approval controls",
+        "Delegation of approval authority entirely to external consultants"
+      ],
+      "answer": "C",
+      "explanation": "Administrative deficiencies require procedural review and strengthening of internal controls."
+    },
+    {
+      "question": "A series of development approvals granted over several years have gradually weakened key provisions of the Abuja Master Plan. What is the MOST significant long-term risk?",
+      "options": [
+        "Reduced property tax growth",
+        "Erosion of strategic urban development objectives",
+        "Increased demand for building materials",
+        "Delays in routine maintenance activities"
+      ],
+      "answer": "B",
+      "explanation": "Repeated departures from the Master Plan can undermine coordinated growth, infrastructure planning, and long-term urban sustainability."
+    },
+    {
+      "question": "A district experiencing rapid commercial expansion is beginning to record severe pressure on drainage, parking, and road infrastructure. What should be the MOST strategic planning response?",
+      "options": [
+        "Restrict all future commercial activity permanently",
+        "Introduce integrated infrastructure upgrading tied to development management measures",
+        "Suspend issuance of all Certificates of Occupancy within the district",
+        "Convert adjacent residential districts immediately into industrial zones"
+      ],
+      "answer": "B",
+      "explanation": "Rapid urban growth requires coordinated infrastructure improvement and effective development management."
+    },
+    {
+      "question": "A developer commences excavation on a site before final approval is granted, claiming that only “preliminary works” are ongoing. What should be the MOST appropriate professional response?",
+      "options": [
+        "Permit excavation pending final approval since no structure exists yet",
+        "Require immediate suspension pending compliance with approval procedures",
+        "Approve the project conditionally after foundation completion",
+        "Issue occupancy certification subject to later documentation"
+      ],
+      "answer": "B",
+      "explanation": "No physical development activity should commence without appropriate approval and compliance procedures."
+    },
+    {
+      "question": "Which factor MOST undermines implementation of the Abuja Master Plan?",
+      "options": [
+        "Enforcement inconsistencies and unauthorized land use alterations",
+        "Existence of district infrastructure standards",
+        "Application of GIS-based land management systems",
+        "Coordination among technical departments"
+      ],
+      "answer": "A",
+      "explanation": "Weak enforcement and deviations from approved land use significantly undermine implementation objectives."
+    },
+    {
+      "question": "A supervising officer discovers that field inspection reports are routinely submitted without photographic or spatial evidence. What management action is MOST appropriate?",
+      "options": [
+        "Accept verbal descriptions where inspectors are experienced",
+        "Reduce inspection frequency to improve report quality",
+        "Introduce standardized reporting protocols with verifiable documentation requirements",
+        "Restrict field inspections to senior management staff only"
+      ],
+      "answer": "C",
+      "explanation": "Reliable inspection systems require evidence-based documentation and standardized reporting procedures."
+    },
+    {
+      "question": "The Federal Capital Territory seeks to achieve balanced regional development over the next twenty years. Which policy approach is MOST likely to achieve this objective?",
+      "options": [
+        "Concentrating all major investments within the city centre",
+        "Coordinating infrastructure, economic activities, and settlement growth across the Territory",
+        "Restricting development within satellite towns",
+        "Eliminating development control in peri-urban districts"
+      ],
+      "answer": "B",
+      "explanation": "Balanced regional development requires coordinated planning of infrastructure, economic opportunities, and settlement expansion throughout the Territory."
+    }
+  ]
+};
+
+(function(){
+const SESSION_PASSWORD='emerald';const EXAM_SECONDS=25*60;let selectedGL='',activeQuestions=[],currentIndex=0,answers=[],timerId=null,remaining=EXAM_SECONDS,candidate='',glLabel='';const $=id=>document.getElementById(id);const letters=['A','B','C','D'];
+function shuffle(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function prepareQuestions(bank){return shuffle(bank).map(q=>{const correctText=q.options[letters.indexOf(q.answer)];const objs=q.options.map((text,idx)=>({text,originalLetter:letters[idx]}));const opts=shuffle(objs);const newAnswer=letters[opts.findIndex(o=>o.text===correctText)];return {question:q.question,options:opts.map(o=>o.text),answer:newAnswer,explanation:q.explanation}})}
+function selectGL(card){document.querySelectorAll('.gl-card').forEach(c=>c.classList.remove('active'));card.classList.add('active');selectedGL=card.dataset.gl;glLabel=card.querySelector('strong').innerText}
+document.querySelectorAll('.gl-card').forEach(card=>card.addEventListener('click',()=>selectGL(card)));
+$('startBtn').addEventListener('click',()=>{candidate=$('candidateName').value.trim();const password=$('sessionPassword').value.trim();if(!candidate)return alert('Please enter candidate full name.');if(password!==SESSION_PASSWORD)return alert('Incorrect session password.');if(!selectedGL)return alert('Please select a grade level.');activeQuestions=prepareQuestions(questionBanks[selectedGL]);answers=new Array(activeQuestions.length).fill(null);$('setupScreen').classList.add('hidden');$('examScreen').classList.remove('hidden');$('candidateMeta').textContent=candidate+' • '+glLabel+' • Town Planning Officers Cadre';renderQuestion();renderPalette();startTimer();});
+function startTimer(){updateTimer();timerId=setInterval(()=>{remaining--;updateTimer();if(remaining<=0)submitExam();},1000)}
+function updateTimer(){const m=Math.floor(Math.max(0,remaining)/60);const s=Math.max(0,remaining)%60;$('timer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('timer').classList.toggle('danger',remaining<=120)}
+function renderQuestion(){const q=activeQuestions[currentIndex];$('qLabel').textContent='Question '+(currentIndex+1)+' of '+activeQuestions.length;$('progressMeta').textContent='Answered: '+answers.filter(Boolean).length+' / '+activeQuestions.length;$('questionText').textContent=q.question;$('optionsBox').innerHTML='';q.options.forEach((opt,idx)=>{const btn=document.createElement('button');btn.className='option'+(answers[currentIndex]===letters[idx]?' selected':'');btn.innerHTML='<span class="letter">'+letters[idx]+'.</span><span>'+escapeHtml(opt)+'</span>';btn.onclick=()=>{answers[currentIndex]=letters[idx];renderQuestion();renderPalette();};$('optionsBox').appendChild(btn);});$('prevBtn').disabled=currentIndex===0;$('nextBtn').disabled=currentIndex===activeQuestions.length-1;}
+function renderPalette(){$('paletteBox').innerHTML='';activeQuestions.forEach((q,idx)=>{const b=document.createElement('button');b.textContent=idx+1;b.className='pal-btn'+(answers[idx]?' answered':'')+(idx===currentIndex?' current':'');b.onclick=()=>{currentIndex=idx;renderQuestion();renderPalette();};$('paletteBox').appendChild(b);})}
+$('prevBtn').onclick=()=>{if(currentIndex>0){currentIndex--;renderQuestion();renderPalette();}};$('nextBtn').onclick=()=>{if(currentIndex<activeQuestions.length-1){currentIndex++;renderQuestion();renderPalette();}};$('finishBtn').onclick=()=>$('modal').classList.remove('hidden');$('cancelSubmit').onclick=()=>$('modal').classList.add('hidden');$('confirmSubmit').onclick=()=>submitExam();
+function submitExam(){if(timerId)clearInterval(timerId);$('modal').classList.add('hidden');$('examScreen').classList.add('hidden');$('reviewScreen').classList.remove('hidden');let correct=0,wrong=0,unanswered=0;activeQuestions.forEach((q,i)=>{if(!answers[i])unanswered++;else if(answers[i]===q.answer)correct++;else wrong++;});const score=Math.round((correct/activeQuestions.length)*100);$('scoreBox').textContent=score+'%';$('correctBox').textContent=correct;$('wrongBox').textContent=wrong;$('unansweredBox').textContent=unanswered;renderReview();window.scrollTo(0,0);}
+function renderReview(){$('reviewList').innerHTML='';activeQuestions.forEach((q,i)=>{const user=answers[i]||'Unanswered';const status=user===q.answer?'correct':(user==='Unanswered'?'wrong':'wrong');const div=document.createElement('div');div.className='review-item';div.innerHTML='<strong>Question '+(i+1)+'</strong><p>'+escapeHtml(q.question)+'</p><p>Your answer: <span class="'+status+'">'+user+'</span> | Correct answer: <span class="correct">'+q.answer+'</span></p><p><strong>Explanation:</strong> '+escapeHtml(q.explanation)+'</p>';$('reviewList').appendChild(div);})}
+function escapeHtml(str){return String(str).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));}
+})();
+</script>
+</body></html>
